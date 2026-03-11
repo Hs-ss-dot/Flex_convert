@@ -26,9 +26,7 @@ class FlexConvertApp extends StatelessWidget {
   }
 }
 
-// ─────────────────────────────────────────────────────────────────────────────
-// Página principal — StatefulWidget
-// ─────────────────────────────────────────────────────────────────────────────
+
 class ConversorPage extends StatefulWidget {
   const ConversorPage({super.key});
 
@@ -64,7 +62,7 @@ class _ConversorPageState extends State<ConversorPage> {
     setState(() => _resultado = convertido);
   }
 
-  // ── Troca origem ↔ destino ────────────────────────────────────────────────
+
   void _trocarMoedas() {
     setState(() {
       final temp    = _moedaOrigem;
@@ -87,7 +85,6 @@ class _ConversorPageState extends State<ConversorPage> {
     return Scaffold(
       backgroundColor: const Color(0xFFF0F4FF),
 
-      // ── AppBar ──────────────────────────────────────────────────────────
       appBar: AppBar(
         backgroundColor: const Color(0xFF1565C0),
         foregroundColor: Colors.white,
@@ -112,8 +109,7 @@ class _ConversorPageState extends State<ConversorPage> {
           children: [
             const SizedBox(height: 10),
 
-            // ── Card de conversão ────────────────────────────────────────
-            Container(
+            
               decoration: BoxDecoration(
                 color: Colors.white,
                 borderRadius: BorderRadius.circular(20),
@@ -143,7 +139,7 @@ class _ConversorPageState extends State<ConversorPage> {
 
                   const SizedBox(height: 16),
 
-                  // ── Campo de entrada ─────────────────────────────────
+                 
                   _labelSecao('Valor a Converter'),
                   const SizedBox(height: 8),
                   TextField(
@@ -182,7 +178,7 @@ class _ConversorPageState extends State<ConversorPage> {
 
                   const SizedBox(height: 20),
 
-                  // ── Botão de trocar ──────────────────────────────────
+               
                   Center(
                     child: GestureDetector(
                       onTap: _trocarMoedas,
@@ -211,7 +207,7 @@ class _ConversorPageState extends State<ConversorPage> {
 
                   const SizedBox(height: 20),
 
-                  // ── Moeda de DESTINO ─────────────────────────────────
+                  
                   _labelSecao('Moeda de Destino'),
                   const SizedBox(height: 8),
                   _dropdownMoeda(
@@ -228,7 +224,7 @@ class _ConversorPageState extends State<ConversorPage> {
 
             const SizedBox(height: 24),
 
-            // ── Card de resultado ────────────────────────────────────────
+          
             Container(
               width: double.infinity,
               decoration: BoxDecoration(
@@ -281,7 +277,7 @@ class _ConversorPageState extends State<ConversorPage> {
 
             const SizedBox(height: 24),
 
-            // ── Taxas de referência ──────────────────────────────────────
+            
             Container(
               decoration: BoxDecoration(
                 color: Colors.white,
@@ -332,7 +328,7 @@ class _ConversorPageState extends State<ConversorPage> {
     );
   }
 
-  // ── Helpers de UI ──────────────────────────────────────────────────────────
+
 
   Widget _labelSecao(String texto) {
     return Text(
