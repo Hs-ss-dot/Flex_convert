@@ -21,9 +21,6 @@ class MoedaModel {
   int get hashCode => codigo.hashCode;
 }
 
-// ─────────────────────────────────────────────────────────────────────────────
-// Dados mockados — taxas aproximadas (referência estática)
-// ─────────────────────────────────────────────────────────────────────────────
 const List<MoedaModel> moedas = [
   MoedaModel(
     nome: 'Real Brasileiro',
