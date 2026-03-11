@@ -102,7 +102,7 @@ class _ConversorPageState extends State<ConversorPage> {
         shadowColor: Colors.black38,
       ),
 
-      // ── Body ────────────────────────────────────────────────────────────
+
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(20),
         child: Column(
@@ -125,7 +125,7 @@ class _ConversorPageState extends State<ConversorPage> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  // ── Moeda de ORIGEM ──────────────────────────────────
+                
                   _labelSecao('Moeda de Origem'),
                   const SizedBox(height: 8),
                   _dropdownMoeda(
